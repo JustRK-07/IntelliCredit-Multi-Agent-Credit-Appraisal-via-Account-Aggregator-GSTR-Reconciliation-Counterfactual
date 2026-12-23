@@ -13,6 +13,7 @@ import {
   PanelLeftClose,
   PanelLeft,
   Play,
+  Cpu,
 } from "lucide-react";
 import { useDataset } from "@/contexts/DatasetContext";
 import { useDemoTour } from "@/contexts/DemoTourContext";
@@ -34,6 +35,7 @@ import { Tooltip, TooltipContent, TooltipTrigger } from "@/components/ui/tooltip
 
 const navItems = [
   { title: "Dashboard", path: "/", icon: LayoutDashboard },
+  { title: "Live Appraisal", path: "/live", icon: Cpu },
   { title: "Document Upload", path: "/upload", icon: Upload },
   { title: "Agent Progress", path: "/agents", icon: Activity },
   { title: "Risk Analytics", path: "/risk", icon: BarChart3 },
@@ -210,7 +212,7 @@ export function AppSidebar() {
         <div className="px-4 py-2 border-t border-sidebar-border">
           {!collapsed ? (
             <p className="text-[9px] text-muted-foreground/60 font-body">
-              Powered by India Stack AA · GSTN
+              Credit appraisal prototype
             </p>
           ) : (
             <div className="h-3" />

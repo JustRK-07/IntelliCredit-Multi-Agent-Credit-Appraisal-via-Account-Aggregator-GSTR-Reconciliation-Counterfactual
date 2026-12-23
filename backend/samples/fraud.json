@@ -1,0 +1,2266 @@
+{
+ "company": "Northgate Exim (fictional)",
+ "industry": "Import and export trading",
+ "industry_outlook": "negative",
+ "loan": {
+  "amount": 2250.0,
+  "annual_rate": 0.125,
+  "tenor_months": 60,
+  "purpose": "term loan",
+  "collateral_value": 700.0
+ },
+ "accounts": [
+  {
+   "year": "FY23",
+   "revenue": 3600.0,
+   "ebitda": 288.0,
+   "interest": 140.0,
+   "tax": 29.6,
+   "principal_repaid": 100.0,
+   "total_debt": 1400.0,
+   "net_worth": 800.0,
+   "current_assets": 1500.0,
+   "current_liabilities": 1500.0
+  },
+  {
+   "year": "FY24",
+   "revenue": 4300.0,
+   "ebitda": 344.0,
+   "interest": 160.0,
+   "tax": 36.8,
+   "principal_repaid": 110.0,
+   "total_debt": 1700.0,
+   "net_worth": 850.0,
+   "current_assets": 1800.0,
+   "current_liabilities": 1850.0
+  },
+  {
+   "year": "FY25",
+   "revenue": 5200.0,
+   "ebitda": 390.0,
+   "interest": 190.0,
+   "tax": 40.0,
+   "principal_repaid": 120.0,
+   "total_debt": 2100.0,
+   "net_worth": 880.0,
+   "current_assets": 2200.0,
+   "current_liabilities": 2300.0
+  }
+ ],
+ "gstr1": [
+  {
+   "period": "2024-04",
+   "buyer": "Orbit Trading",
+   "taxable_value": 246.93
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Delta Impex",
+   "taxable_value": 112.24
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Harbour Goods",
+   "taxable_value": 89.79
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Orbit Trading",
+   "taxable_value": 242.41
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Delta Impex",
+   "taxable_value": 110.19
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Harbour Goods",
+   "taxable_value": 88.15
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Orbit Trading",
+   "taxable_value": 252.37
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Delta Impex",
+   "taxable_value": 114.71
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Harbour Goods",
+   "taxable_value": 91.77
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Orbit Trading",
+   "taxable_value": 241.88
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Delta Impex",
+   "taxable_value": 109.95
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Harbour Goods",
+   "taxable_value": 87.96
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Orbit Trading",
+   "taxable_value": 249.27
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Delta Impex",
+   "taxable_value": 113.3
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Harbour Goods",
+   "taxable_value": 90.64
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Orbit Trading",
+   "taxable_value": 220.13
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Delta Impex",
+   "taxable_value": 100.06
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Harbour Goods",
+   "taxable_value": 80.05
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Orbit Trading",
+   "taxable_value": 221.74
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Delta Impex",
+   "taxable_value": 100.79
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Harbour Goods",
+   "taxable_value": 80.63
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Orbit Trading",
+   "taxable_value": 246.35
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Delta Impex",
+   "taxable_value": 111.98
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Harbour Goods",
+   "taxable_value": 89.58
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Orbit Trading",
+   "taxable_value": 256.23
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Delta Impex",
+   "taxable_value": 116.47
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Harbour Goods",
+   "taxable_value": 93.17
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Orbit Trading",
+   "taxable_value": 242.83
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Delta Impex",
+   "taxable_value": 110.38
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Harbour Goods",
+   "taxable_value": 88.3
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Orbit Trading",
+   "taxable_value": 254.54
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Delta Impex",
+   "taxable_value": 115.7
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Harbour Goods",
+   "taxable_value": 92.56
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Orbit Trading",
+   "taxable_value": 246.16
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Delta Impex",
+   "taxable_value": 111.89
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Harbour Goods",
+   "taxable_value": 89.51
+  }
+ ],
+ "gst": [
+  {
+   "period": "2024-04",
+   "itc_2a": 37.71,
+   "itc_3b": 51.94,
+   "outward_3b": 445.89
+  },
+  {
+   "period": "2024-05",
+   "itc_2a": 37.02,
+   "itc_3b": 51.02,
+   "outward_3b": 437.66
+  },
+  {
+   "period": "2024-06",
+   "itc_2a": 38.54,
+   "itc_3b": 53.5,
+   "outward_3b": 455.38
+  },
+  {
+   "period": "2024-07",
+   "itc_2a": 36.94,
+   "itc_3b": 51.02,
+   "outward_3b": 439.23
+  },
+  {
+   "period": "2024-08",
+   "itc_2a": 38.07,
+   "itc_3b": 52.21,
+   "outward_3b": 453.13
+  },
+  {
+   "period": "2024-09",
+   "itc_2a": 33.62,
+   "itc_3b": 46.28,
+   "outward_3b": 399.26
+  },
+  {
+   "period": "2024-10",
+   "itc_2a": 33.87,
+   "itc_3b": 46.72,
+   "outward_3b": 399.3
+  },
+  {
+   "period": "2024-11",
+   "itc_2a": 37.62,
+   "itc_3b": 52.32,
+   "outward_3b": 446.0
+  },
+  {
+   "period": "2024-12",
+   "itc_2a": 39.13,
+   "itc_3b": 53.71,
+   "outward_3b": 464.46
+  },
+  {
+   "period": "2025-01",
+   "itc_2a": 37.09,
+   "itc_3b": 51.3,
+   "outward_3b": 439.11
+  },
+  {
+   "period": "2025-02",
+   "itc_2a": 38.87,
+   "itc_3b": 54.34,
+   "outward_3b": 460.36
+  },
+  {
+   "period": "2025-03",
+   "itc_2a": 37.6,
+   "itc_3b": 51.22,
+   "outward_3b": 446.22
+  }
+ ],
+ "bank": [
+  {
+   "day": "2024-04-02",
+   "narration": "NEFT Orbit Trading",
+   "amount": 46.04,
+   "balance": 358.04,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-04-02",
+   "narration": "NEFT Delta Impex",
+   "amount": 23.85,
+   "balance": 381.89,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-04-02",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 84.43,
+   "balance": 466.32,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-04-03",
+   "narration": "RTGS suppliers",
+   "amount": -72.18,
+   "balance": 394.14,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-04",
+   "narration": "NEFT Harbour Goods",
+   "amount": 19.45,
+   "balance": 413.59,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-04-05",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -84.4,
+   "balance": 329.19,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-04-09",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.71,
+   "balance": 373.9,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-04-10",
+   "narration": "RTGS suppliers",
+   "amount": -73.37,
+   "balance": 300.53,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-11",
+   "narration": "NEFT Delta Impex",
+   "amount": 29.68,
+   "balance": 330.21,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-04-11",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.0,
+   "balance": 346.21,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-04-15",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.79,
+   "balance": 364.0,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-04-16",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 89.16,
+   "balance": 453.16,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-04-17",
+   "narration": "RTGS suppliers",
+   "amount": -69.78,
+   "balance": 383.38,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-18",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.48,
+   "balance": 405.86,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-04-19",
+   "narration": "NEFT Orbit Trading",
+   "amount": 62.82,
+   "balance": 468.68,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-04-19",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -88.36,
+   "balance": 380.32,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-04-22",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.01,
+   "balance": 400.33,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-04-23",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.86,
+   "balance": 418.19,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-04-24",
+   "narration": "RTGS suppliers",
+   "amount": -81.3,
+   "balance": 336.89,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-25",
+   "narration": "NEFT Orbit Trading",
+   "amount": 45.87,
+   "balance": 382.76,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-04-26",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 342.76,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-04-30",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 62.11,
+   "balance": 404.87,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.17,
+   "balance": 470.04,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "NEFT Delta Impex",
+   "amount": 25.28,
+   "balance": 495.32,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "RTGS suppliers",
+   "amount": -69.18,
+   "balance": 426.14,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-02",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.59,
+   "balance": 447.73,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-05-03",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -61.82,
+   "balance": 385.91,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-05-08",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.24,
+   "balance": 408.15,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-05-08",
+   "narration": "RTGS suppliers",
+   "amount": -75.56,
+   "balance": 332.59,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-10",
+   "narration": "NEFT Orbit Trading",
+   "amount": 48.22,
+   "balance": 380.81,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-05-10",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.01,
+   "balance": 396.82,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-05-14",
+   "narration": "NEFT Harbour Goods",
+   "amount": 19.8,
+   "balance": 416.62,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-05-14",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 67.41,
+   "balance": 484.03,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-05-15",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.45,
+   "balance": 510.48,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-05-15",
+   "narration": "RTGS suppliers",
+   "amount": -71.02,
+   "balance": 439.46,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-16",
+   "narration": "NEFT Orbit Trading",
+   "amount": 50.13,
+   "balance": 489.59,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-05-17",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -67.39,
+   "balance": 422.2,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-05-21",
+   "narration": "NEFT Delta Impex",
+   "amount": 24.98,
+   "balance": 447.18,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "NEFT Orbit Trading",
+   "amount": 45.22,
+   "balance": 492.4,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "RTGS suppliers",
+   "amount": -70.92,
+   "balance": 421.48,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-23",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.65,
+   "balance": 438.13,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-05-24",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 398.13,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-05-28",
+   "narration": "NEFT Delta Impex",
+   "amount": 24.93,
+   "balance": 423.06,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-05-28",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 71.89,
+   "balance": 494.95,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.75,
+   "balance": 516.7,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "RTGS suppliers",
+   "amount": -72.93,
+   "balance": 443.77,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-30",
+   "narration": "NEFT Orbit Trading",
+   "amount": 64.35,
+   "balance": 508.12,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-05-31",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -71.18,
+   "balance": 436.94,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-05-31",
+   "narration": "NACH return insufficient funds",
+   "amount": -0.01,
+   "balance": 436.93,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-06-05",
+   "narration": "NEFT Orbit Trading",
+   "amount": 60.26,
+   "balance": 497.19,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-06-05",
+   "narration": "RTGS suppliers",
+   "amount": -72.18,
+   "balance": 425.01,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-06",
+   "narration": "NEFT Harbour Goods",
+   "amount": 23.76,
+   "balance": 448.77,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-06-07",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.67,
+   "balance": 469.44,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-06-11",
+   "narration": "NEFT Orbit Trading",
+   "amount": 49.08,
+   "balance": 518.52,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-06-11",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.65,
+   "balance": 541.17,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-06-11",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 78.3,
+   "balance": 619.47,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-06-12",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.87,
+   "balance": 636.34,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-06-12",
+   "narration": "RTGS suppliers",
+   "amount": -76.85,
+   "balance": 559.49,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-14",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -78.22,
+   "balance": 481.27,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-06-17",
+   "narration": "NEFT Delta Impex",
+   "amount": 29.49,
+   "balance": 510.76,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-06-18",
+   "narration": "NEFT Harbour Goods",
+   "amount": 23.38,
+   "balance": 534.14,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-06-19",
+   "narration": "RTGS suppliers",
+   "amount": -68.32,
+   "balance": 465.82,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-20",
+   "narration": "NEFT Orbit Trading",
+   "amount": 53.17,
+   "balance": 518.99,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-06-21",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 478.99,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-06-24",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.43,
+   "balance": 544.42,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-06-24",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.47,
+   "balance": 561.89,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-06-25",
+   "narration": "NEFT Delta Impex",
+   "amount": 24.15,
+   "balance": 586.04,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-06-25",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 81.36,
+   "balance": 667.4,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-06-26",
+   "narration": "RTGS suppliers",
+   "amount": -74.24,
+   "balance": 593.16,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-28",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -80.8,
+   "balance": 512.36,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-07-01",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.95,
+   "balance": 578.31,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-07-02",
+   "narration": "NEFT Delta Impex",
+   "amount": 23.29,
+   "balance": 601.6,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-07-02",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.22,
+   "balance": 622.82,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-07-03",
+   "narration": "RTGS suppliers",
+   "amount": -75.37,
+   "balance": 547.45,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-09",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 62.35,
+   "balance": 609.8,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-07-10",
+   "narration": "NEFT Harbour Goods",
+   "amount": 19.54,
+   "balance": 629.34,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-07-10",
+   "narration": "RTGS suppliers",
+   "amount": -69.13,
+   "balance": 560.21,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-11",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.7,
+   "balance": 604.91,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-07-11",
+   "narration": "NEFT Delta Impex",
+   "amount": 28.39,
+   "balance": 633.3,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-07-12",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -61.77,
+   "balance": 571.53,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-07-15",
+   "narration": "NEFT Delta Impex",
+   "amount": 25.61,
+   "balance": 597.14,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-07-16",
+   "narration": "NEFT Harbour Goods",
+   "amount": 19.04,
+   "balance": 616.18,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-07-17",
+   "narration": "RTGS suppliers",
+   "amount": -79.03,
+   "balance": 537.15,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-18",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.02,
+   "balance": 602.17,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-07-19",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 562.17,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-07-23",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 73.39,
+   "balance": 635.56,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-07-24",
+   "narration": "NEFT Orbit Trading",
+   "amount": 62.08,
+   "balance": 697.64,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-07-24",
+   "narration": "RTGS suppliers",
+   "amount": -75.62,
+   "balance": 622.02,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-25",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.88,
+   "balance": 642.9,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-07-25",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.57,
+   "balance": 660.47,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-07-26",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -72.89,
+   "balance": 587.58,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-07-30",
+   "narration": "NACH return insufficient funds",
+   "amount": -0.01,
+   "balance": 587.57,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-07-31",
+   "narration": "RTGS suppliers",
+   "amount": -68.02,
+   "balance": 519.55,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.67,
+   "balance": 564.22,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.48,
+   "balance": 586.7,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.33,
+   "balance": 603.03,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-08-05",
+   "narration": "NEFT Orbit Trading",
+   "amount": 61.67,
+   "balance": 664.7,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-08-05",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.57,
+   "balance": 687.27,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-08-05",
+   "narration": "NEFT Harbour Goods",
+   "amount": 23.19,
+   "balance": 710.46,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-08-06",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 68.17,
+   "balance": 778.63,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-08-07",
+   "narration": "RTGS suppliers",
+   "amount": -72.59,
+   "balance": 706.04,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-09",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -68.14,
+   "balance": 637.9,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "NEFT Delta Impex",
+   "amount": 29.24,
+   "balance": 667.14,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.03,
+   "balance": 683.17,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "RTGS suppliers",
+   "amount": -78.83,
+   "balance": 604.34,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-16",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.96,
+   "balance": 649.3,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-08-16",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 609.3,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-08-19",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.53,
+   "balance": 653.83,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "NEFT Delta Impex",
+   "amount": 21.07,
+   "balance": 674.9,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 67.53,
+   "balance": 742.43,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-08-21",
+   "narration": "RTGS suppliers",
+   "amount": -73.3,
+   "balance": 669.13,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-22",
+   "narration": "NEFT Harbour Goods",
+   "amount": 23.63,
+   "balance": 692.76,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-08-23",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -67.15,
+   "balance": 625.61,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-08-28",
+   "narration": "NEFT Harbour Goods",
+   "amount": 22.58,
+   "balance": 648.19,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-08-28",
+   "narration": "RTGS suppliers",
+   "amount": -79.09,
+   "balance": 569.1,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-29",
+   "narration": "NEFT Orbit Trading",
+   "amount": 46.92,
+   "balance": 616.02,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-08-29",
+   "narration": "NEFT Delta Impex",
+   "amount": 21.83,
+   "balance": 637.85,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-09-03",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 82.59,
+   "balance": 720.44,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-09-04",
+   "narration": "NEFT Delta Impex",
+   "amount": 24.61,
+   "balance": 745.05,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-09-04",
+   "narration": "RTGS suppliers",
+   "amount": -70.46,
+   "balance": 674.59,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-06",
+   "narration": "NEFT Orbit Trading",
+   "amount": 49.2,
+   "balance": 723.79,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-09-06",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.63,
+   "balance": 740.42,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-09-06",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -81.96,
+   "balance": 658.46,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-09-09",
+   "narration": "NEFT Orbit Trading",
+   "amount": 58.29,
+   "balance": 716.75,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-09-11",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.29,
+   "balance": 734.04,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-09-11",
+   "narration": "RTGS suppliers",
+   "amount": -73.9,
+   "balance": 660.14,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-12",
+   "narration": "NEFT Delta Impex",
+   "amount": 25.53,
+   "balance": 685.67,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-09-13",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 645.67,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-09-16",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.73,
+   "balance": 711.4,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-09-17",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.77,
+   "balance": 728.17,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-09-17",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 81.29,
+   "balance": 809.46,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-09-18",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.25,
+   "balance": 835.71,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-09-18",
+   "narration": "RTGS suppliers",
+   "amount": -74.98,
+   "balance": 760.73,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-20",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -80.84,
+   "balance": 679.89,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-09-24",
+   "narration": "NEFT Orbit Trading",
+   "amount": 46.92,
+   "balance": 726.81,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-09-24",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.98,
+   "balance": 748.79,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-09-25",
+   "narration": "RTGS suppliers",
+   "amount": -80.2,
+   "balance": 668.59,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-26",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.2,
+   "balance": 694.79,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-09-28",
+   "narration": "NACH return insufficient funds",
+   "amount": -0.01,
+   "balance": 694.78,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-09-30",
+   "narration": "NEFT Orbit Trading",
+   "amount": 61.15,
+   "balance": 755.93,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-10-01",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 67.81,
+   "balance": 823.74,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.94,
+   "balance": 846.68,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "RTGS suppliers",
+   "amount": -71.31,
+   "balance": 775.37,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-04",
+   "narration": "NEFT Harbour Goods",
+   "amount": 18.14,
+   "balance": 793.51,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-10-04",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -67.43,
+   "balance": 726.08,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-10-08",
+   "narration": "NEFT Orbit Trading",
+   "amount": 49.4,
+   "balance": 775.48,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-10-08",
+   "narration": "NEFT Delta Impex",
+   "amount": 22.81,
+   "balance": 798.29,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-10-09",
+   "narration": "RTGS suppliers",
+   "amount": -68.47,
+   "balance": 729.82,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-11",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.51,
+   "balance": 747.33,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-10-11",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 707.33,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-10-14",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.23,
+   "balance": 728.56,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-10-15",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 63.07,
+   "balance": 791.63,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.83,
+   "balance": 857.46,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "RTGS suppliers",
+   "amount": -82.36,
+   "balance": 775.1,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-18",
+   "narration": "NEFT Delta Impex",
+   "amount": 25.26,
+   "balance": 800.36,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-10-18",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -62.74,
+   "balance": 737.62,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-10-22",
+   "narration": "NEFT Orbit Trading",
+   "amount": 62.49,
+   "balance": 800.11,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.4,
+   "balance": 820.51,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.86,
+   "balance": 838.37,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "RTGS suppliers",
+   "amount": -68.26,
+   "balance": 770.11,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-28",
+   "narration": "NEFT Harbour Goods",
+   "amount": 18.98,
+   "balance": 789.09,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-10-29",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 73.47,
+   "balance": 862.56,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-10-30",
+   "narration": "RTGS suppliers",
+   "amount": -80.49,
+   "balance": 782.07,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-01",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.41,
+   "balance": 847.48,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-11-01",
+   "narration": "NEFT Delta Impex",
+   "amount": 21.94,
+   "balance": 869.42,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-11-01",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -72.93,
+   "balance": 796.49,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-11-04",
+   "narration": "NEFT Orbit Trading",
+   "amount": 46.33,
+   "balance": 842.82,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-11-06",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.74,
+   "balance": 860.56,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-11-06",
+   "narration": "RTGS suppliers",
+   "amount": -73.03,
+   "balance": 787.53,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-08",
+   "narration": "NEFT Delta Impex",
+   "amount": 27.1,
+   "balance": 814.63,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-11-08",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 774.63,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-11-12",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.97,
+   "balance": 819.6,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-11-12",
+   "narration": "NEFT Harbour Goods",
+   "amount": 22.52,
+   "balance": 842.12,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-11-12",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 72.27,
+   "balance": 914.39,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-11-13",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.38,
+   "balance": 934.77,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-11-13",
+   "narration": "RTGS suppliers",
+   "amount": -79.78,
+   "balance": 854.99,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-15",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -71.82,
+   "balance": 783.17,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-11-19",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.31,
+   "balance": 803.48,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-11-20",
+   "narration": "RTGS suppliers",
+   "amount": -68.45,
+   "balance": 735.03,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-21",
+   "narration": "NEFT Harbour Goods",
+   "amount": 20.38,
+   "balance": 755.41,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-11-22",
+   "narration": "NEFT Orbit Trading",
+   "amount": 50.87,
+   "balance": 806.28,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-11-25",
+   "narration": "NEFT Orbit Trading",
+   "amount": 61.51,
+   "balance": 867.79,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-11-26",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 80.86,
+   "balance": 948.65,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-11-27",
+   "narration": "RTGS suppliers",
+   "amount": -69.96,
+   "balance": 878.69,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-27",
+   "narration": "NACH return insufficient funds",
+   "amount": -0.01,
+   "balance": 878.68,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Delta Impex",
+   "amount": 21.55,
+   "balance": 900.23,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.73,
+   "balance": 916.96,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -80.38,
+   "balance": 836.58,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "NEFT Orbit Trading",
+   "amount": 58.69,
+   "balance": 895.27,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.96,
+   "balance": 917.23,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "RTGS suppliers",
+   "amount": -80.76,
+   "balance": 836.47,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-05",
+   "narration": "NEFT Delta Impex",
+   "amount": 29.53,
+   "balance": 866.0,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-12-06",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 826.0,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-12-10",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 60.18,
+   "balance": 886.18,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-12-11",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.44,
+   "balance": 912.62,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-12-11",
+   "narration": "RTGS suppliers",
+   "amount": -70.56,
+   "balance": 842.06,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-12",
+   "narration": "NEFT Orbit Trading",
+   "amount": 53.16,
+   "balance": 895.22,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-12-12",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.82,
+   "balance": 917.04,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-12-13",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -60.12,
+   "balance": 856.92,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-12-16",
+   "narration": "NEFT Delta Impex",
+   "amount": 24.06,
+   "balance": 880.98,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-12-18",
+   "narration": "NEFT Harbour Goods",
+   "amount": 19.69,
+   "balance": 900.67,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-12-18",
+   "narration": "RTGS suppliers",
+   "amount": -69.94,
+   "balance": 830.73,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-19",
+   "narration": "NEFT Orbit Trading",
+   "amount": 46.5,
+   "balance": 877.23,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-12-23",
+   "narration": "NEFT Orbit Trading",
+   "amount": 45.14,
+   "balance": 922.37,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-12-24",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.41,
+   "balance": 948.78,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2024-12-24",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 71.13,
+   "balance": 1019.91,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-12-25",
+   "narration": "RTGS suppliers",
+   "amount": -76.83,
+   "balance": 943.08,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-26",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.71,
+   "balance": 959.79,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-12-27",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -70.77,
+   "balance": 889.02,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2024-12-30",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.87,
+   "balance": 905.89,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2024-12-31",
+   "narration": "NEFT Orbit Trading",
+   "amount": 51.65,
+   "balance": 957.54,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2024-12-31",
+   "narration": "NEFT Delta Impex",
+   "amount": 25.21,
+   "balance": 982.75,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-01-01",
+   "narration": "RTGS suppliers",
+   "amount": -74.86,
+   "balance": 907.89,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-03",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 867.89,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-01-06",
+   "narration": "NEFT Delta Impex",
+   "amount": 29.76,
+   "balance": 897.65,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-01-07",
+   "narration": "NEFT Orbit Trading",
+   "amount": 50.64,
+   "balance": 948.29,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-01-07",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 79.09,
+   "balance": 1027.38,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-01-08",
+   "narration": "RTGS suppliers",
+   "amount": -76.61,
+   "balance": 950.77,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-09",
+   "narration": "NEFT Harbour Goods",
+   "amount": 18.52,
+   "balance": 969.29,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-01-10",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -78.37,
+   "balance": 890.92,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-01-14",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.4,
+   "balance": 917.32,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-01-14",
+   "narration": "NEFT Harbour Goods",
+   "amount": 20.97,
+   "balance": 938.29,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-01-15",
+   "narration": "RTGS suppliers",
+   "amount": -76.72,
+   "balance": 861.57,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-17",
+   "narration": "NEFT Orbit Trading",
+   "amount": 59.14,
+   "balance": 920.71,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-01-20",
+   "narration": "NEFT Harbour Goods",
+   "amount": 19.2,
+   "balance": 939.91,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-01-21",
+   "narration": "NEFT Orbit Trading",
+   "amount": 62.24,
+   "balance": 1002.15,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-01-21",
+   "narration": "NEFT Delta Impex",
+   "amount": 25.65,
+   "balance": 1027.8,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-01-21",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 71.51,
+   "balance": 1099.31,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-01-22",
+   "narration": "RTGS suppliers",
+   "amount": -75.27,
+   "balance": 1024.04,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-24",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -70.88,
+   "balance": 953.16,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-01-26",
+   "narration": "NACH return insufficient funds",
+   "amount": -0.01,
+   "balance": 953.15,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-01-28",
+   "narration": "NEFT Orbit Trading",
+   "amount": 65.36,
+   "balance": 1018.51,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-01-28",
+   "narration": "NEFT Delta Impex",
+   "amount": 20.41,
+   "balance": 1038.92,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-01-29",
+   "narration": "RTGS suppliers",
+   "amount": -77.58,
+   "balance": 961.34,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-31",
+   "narration": "NEFT Harbour Goods",
+   "amount": 22.74,
+   "balance": 984.08,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-01-31",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 944.08,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-02-04",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 67.48,
+   "balance": 1011.56,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "NEFT Orbit Trading",
+   "amount": 46.59,
+   "balance": 1058.15,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "NEFT Harbour Goods",
+   "amount": 21.19,
+   "balance": 1079.34,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "RTGS suppliers",
+   "amount": -72.12,
+   "balance": 1007.22,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-07",
+   "narration": "NEFT Delta Impex",
+   "amount": 24.56,
+   "balance": 1031.78,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-02-07",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -67.07,
+   "balance": 964.71,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-02-10",
+   "narration": "NEFT Harbour Goods",
+   "amount": 20.95,
+   "balance": 985.66,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "NEFT Orbit Trading",
+   "amount": 53.83,
+   "balance": 1039.49,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "RTGS suppliers",
+   "amount": -74.84,
+   "balance": 964.65,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-13",
+   "narration": "NEFT Delta Impex",
+   "amount": 21.79,
+   "balance": 986.44,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-02-18",
+   "narration": "NEFT Orbit Trading",
+   "amount": 53.83,
+   "balance": 1040.27,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-02-18",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 72.01,
+   "balance": 1112.28,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-02-19",
+   "narration": "RTGS suppliers",
+   "amount": -79.66,
+   "balance": 1032.62,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-20",
+   "narration": "NEFT Harbour Goods",
+   "amount": 22.69,
+   "balance": 1055.31,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-02-21",
+   "narration": "NEFT Delta Impex",
+   "amount": 27.8,
+   "balance": 1083.11,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-02-21",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -71.34,
+   "balance": 1011.77,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-02-24",
+   "narration": "NEFT Delta Impex",
+   "amount": 28.02,
+   "balance": 1039.79,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-02-26",
+   "narration": "NEFT Orbit Trading",
+   "amount": 53.47,
+   "balance": 1093.26,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-02-26",
+   "narration": "RTGS suppliers",
+   "amount": -68.11,
+   "balance": 1025.15,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-28",
+   "narration": "NEFT Harbour Goods",
+   "amount": 20.08,
+   "balance": 1045.23,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-02-28",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 1005.23,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-03-04",
+   "narration": "NEFT Orbit Trading",
+   "amount": 45.81,
+   "balance": 1051.04,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-03-04",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 86.85,
+   "balance": 1137.89,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-03-05",
+   "narration": "NEFT Delta Impex",
+   "amount": 27.78,
+   "balance": 1165.67,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-03-05",
+   "narration": "RTGS suppliers",
+   "amount": -78.78,
+   "balance": 1086.89,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-07",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.64,
+   "balance": 1103.53,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-03-07",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -86.54,
+   "balance": 1016.99,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-03-10",
+   "narration": "NEFT Delta Impex",
+   "amount": 29.96,
+   "balance": 1046.95,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-03-10",
+   "narration": "NEFT Harbour Goods",
+   "amount": 17.55,
+   "balance": 1064.5,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-03-11",
+   "narration": "NEFT Orbit Trading",
+   "amount": 44.57,
+   "balance": 1109.07,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-03-12",
+   "narration": "RTGS suppliers",
+   "amount": -82.23,
+   "balance": 1026.84,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-18",
+   "narration": "NEFT Delta Impex",
+   "amount": 26.86,
+   "balance": 1053.7,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-03-18",
+   "narration": "NEFT Harbour Goods",
+   "amount": 16.52,
+   "balance": 1070.22,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-03-18",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": 82.69,
+   "balance": 1152.91,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-03-19",
+   "narration": "RTGS suppliers",
+   "amount": -72.76,
+   "balance": 1080.15,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-20",
+   "narration": "NEFT Orbit Trading",
+   "amount": 50.33,
+   "balance": 1130.48,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-03-21",
+   "narration": "RTGS Orbit Trading Associates",
+   "amount": -81.99,
+   "balance": 1048.49,
+   "counterparty": "Orbit Trading Associates"
+  },
+  {
+   "day": "2025-03-26",
+   "narration": "RTGS suppliers",
+   "amount": -74.7,
+   "balance": 973.79,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-27",
+   "narration": "NEFT Delta Impex",
+   "amount": 21.44,
+   "balance": 995.23,
+   "counterparty": "Delta Impex"
+  },
+  {
+   "day": "2025-03-28",
+   "narration": "NEFT Orbit Trading",
+   "amount": 50.05,
+   "balance": 1045.28,
+   "counterparty": "Orbit Trading"
+  },
+  {
+   "day": "2025-03-28",
+   "narration": "NEFT Harbour Goods",
+   "amount": 23.71,
+   "balance": 1068.99,
+   "counterparty": "Harbour Goods"
+  },
+  {
+   "day": "2025-03-28",
+   "narration": "Salaries",
+   "amount": -40.0,
+   "balance": 1028.99,
+   "counterparty": ""
+  }
+ ],
+ "promoters": [
+  {
+   "name": "Promoter C",
+   "bureau_score": 642,
+   "open_litigation": 3,
+   "wilful_defaulter": false
+  }
+ ],
+ "site_visit_notes": [
+  "Warehouse mostly idle during the visit.",
+  "Accountant was evasive about the main customer."
+ ]
+}

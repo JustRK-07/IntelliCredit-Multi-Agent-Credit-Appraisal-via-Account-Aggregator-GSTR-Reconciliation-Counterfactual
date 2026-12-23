@@ -50,7 +50,7 @@ export interface AuditTrailDataset {
 
 const approveAudit: AuditTrailDataset = {
   events: [
-    { id: "E001", timestamp: "2024-11-15 14:00:12", actor: "Amit Patel (CO)", actorType: "human", actionType: "initiation", module: "Document Upload", description: "Application initiated", details: "Loan: ₹45Cr Working Capital for Reliance Textiles Pvt Ltd", dataSources: ["Manual Entry"] },
+    { id: "E001", timestamp: "2024-11-15 14:00:12", actor: "Amit Patel (CO)", actorType: "human", actionType: "initiation", module: "Document Upload", description: "Application initiated", details: "Loan: ₹45Cr Working Capital for Asmita Textiles Pvt Ltd", dataSources: ["Manual Entry"] },
     { id: "E002", timestamp: "2024-11-15 14:02:45", actor: "System", actorType: "system", actionType: "verification", module: "Document Upload", description: "AA consent received", details: "Borrower approved Account Aggregator consent via Sahamati network" },
     { id: "E003", timestamp: "2024-11-15 14:05:30", actor: "DocParser Agent", actorType: "ai_agent", actionType: "data_extraction", module: "Agent Progress", description: "Document parsing complete", details: "6/6 documents parsed. 312 data points extracted.", confidence: 97, dataSources: ["Annual Reports", "Bank Statements", "GST Returns", "ITR", "Audited Financials", "MoA"] },
     { id: "E004", timestamp: "2024-11-15 14:10:15", actor: "FinSpread Agent", actorType: "ai_agent", actionType: "analysis", module: "Financial Spreads", description: "Financial spreading complete", details: "3-year P&L, BS, CF spread. 17 ratios calculated. 0 anomalies detected.", confidence: 95, dataSources: ["Audited Financials FY22-24"] },

@@ -16,6 +16,7 @@ import CamReport from "@/pages/CamReport";
 import FinancialSpreads from "@/pages/FinancialSpreads";
 import BankStatementAnalytics from "@/pages/BankStatementAnalytics";
 import AuditTrail from "@/pages/AuditTrail";
+import LiveAppraisal from "@/pages/LiveAppraisal";
 import NotFound from "./pages/NotFound";
 
 const queryClient = new QueryClient();
@@ -31,6 +32,7 @@ const App = () => (
             <Routes>
               <Route element={<AppLayout />}>
                 <Route path="/" element={<Dashboard />} />
+                <Route path="/live" element={<LiveAppraisal />} />
                 <Route path="/upload" element={<DocumentUpload />} />
                 <Route path="/agents" element={<AgentProgress />} />
                 <Route path="/risk" element={<RiskAnalytics />} />

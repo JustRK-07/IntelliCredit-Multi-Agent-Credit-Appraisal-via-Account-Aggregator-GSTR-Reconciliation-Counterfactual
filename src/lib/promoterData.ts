@@ -68,7 +68,7 @@ const approvePromoter: PromoterDataset = {
     { id: "d1", label: "Rajesh Mehta", type: "director", risk: "clean" },
     { id: "d2", label: "Priya Mehta", type: "director", risk: "clean" },
     { id: "d3", label: "Anand Sharma", type: "director", risk: "clean" },
-    { id: "c1", label: "Reliance Textiles", type: "company", risk: "clean" },
+    { id: "c1", label: "Asmita Textiles", type: "company", risk: "clean" },
     { id: "c2", label: "Mehta Holdings", type: "related", risk: "clean" },
     { id: "c3", label: "RT Exports LLP", type: "related", risk: "clean" },
   ],
@@ -83,7 +83,7 @@ const approvePromoter: PromoterDataset = {
     { date: "2022-03", court: "NCLT Mumbai", caseType: "Commercial Dispute", status: "disposed", amount: "₹2.1Cr", description: "Payment dispute with supplier — settled amicably", severity: "low" },
   ],
   news: [
-    { date: "2024-11", source: "Economic Times", headline: "Reliance Textiles wins ₹120Cr export order from H&M", sentiment: "positive", relevance: 95 },
+    { date: "2024-11", source: "Economic Times", headline: "Asmita Textiles wins ₹120Cr export order from H&M", sentiment: "positive", relevance: 95 },
     { date: "2024-09", source: "Business Standard", headline: "Gujarat textile sector sees 15% growth in H1 FY25", sentiment: "positive", relevance: 72 },
     { date: "2024-07", source: "Mint", headline: "Rajesh Mehta elected President of Gujarat Textile Association", sentiment: "positive", relevance: 88 },
     { date: "2024-04", source: "Financial Express", headline: "Textile exports rebound after two quarters of decline", sentiment: "neutral", relevance: 60 },

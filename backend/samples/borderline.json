@@ -1,0 +1,1874 @@
+{
+ "company": "Hosahalli Agro Foods (fictional)",
+ "industry": "Food processing",
+ "industry_outlook": "stable",
+ "loan": {
+  "amount": 900.0,
+  "annual_rate": 0.115,
+  "tenor_months": 60,
+  "purpose": "new processing line",
+  "collateral_value": 850.0
+ },
+ "accounts": [
+  {
+   "year": "FY23",
+   "revenue": 2500.0,
+   "ebitda": 400.0,
+   "interest": 60.0,
+   "tax": 68.0,
+   "principal_repaid": 60.0,
+   "total_debt": 600.0,
+   "net_worth": 1100.0,
+   "current_assets": 900.0,
+   "current_liabilities": 700.0
+  },
+  {
+   "year": "FY24",
+   "revenue": 2800.0,
+   "ebitda": 462.0,
+   "interest": 60.0,
+   "tax": 80.4,
+   "principal_repaid": 60.0,
+   "total_debt": 580.0,
+   "net_worth": 1250.0,
+   "current_assets": 1000.0,
+   "current_liabilities": 760.0
+  },
+  {
+   "year": "FY25",
+   "revenue": 3100.0,
+   "ebitda": 527.0,
+   "interest": 58.0,
+   "tax": 93.8,
+   "principal_repaid": 60.0,
+   "total_debt": 560.0,
+   "net_worth": 1420.0,
+   "current_assets": 1120.0,
+   "current_liabilities": 840.0
+  }
+ ],
+ "gstr1": [
+  {
+   "period": "2024-04",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 122.33
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 79.78
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 63.82
+  },
+  {
+   "period": "2024-05",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 113.71
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 74.16
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 59.33
+  },
+  {
+   "period": "2024-06",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 107.49
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 70.1
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 56.08
+  },
+  {
+   "period": "2024-07",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 109.73
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 71.56
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 57.25
+  },
+  {
+   "period": "2024-08",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 110.02
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 71.75
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 57.4
+  },
+  {
+   "period": "2024-09",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 127.66
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 83.26
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 66.61
+  },
+  {
+   "period": "2024-10",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 120.01
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 78.27
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 62.61
+  },
+  {
+   "period": "2024-11",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 127.48
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 83.14
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 66.51
+  },
+  {
+   "period": "2024-12",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 115.48
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 75.31
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 60.25
+  },
+  {
+   "period": "2025-01",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 110.54
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 72.09
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 57.67
+  },
+  {
+   "period": "2025-02",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 112.5
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 73.37
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 58.69
+  },
+  {
+   "period": "2025-03",
+   "buyer": "FreshMart Chain",
+   "taxable_value": 113.19
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Annapurna Foods",
+   "taxable_value": 73.82
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Krishi Mandi",
+   "taxable_value": 59.06
+  }
+ ],
+ "gst": [
+  {
+   "period": "2024-04",
+   "itc_2a": 22.34,
+   "itc_3b": 22.78,
+   "outward_3b": 265.46
+  },
+  {
+   "period": "2024-05",
+   "itc_2a": 20.77,
+   "itc_3b": 20.67,
+   "outward_3b": 246.38
+  },
+  {
+   "period": "2024-06",
+   "itc_2a": 19.63,
+   "itc_3b": 19.6,
+   "outward_3b": 231.72
+  },
+  {
+   "period": "2024-07",
+   "itc_2a": 20.04,
+   "itc_3b": 19.68,
+   "outward_3b": 238.0
+  },
+  {
+   "period": "2024-08",
+   "itc_2a": 20.09,
+   "itc_3b": 19.89,
+   "outward_3b": 237.73
+  },
+  {
+   "period": "2024-09",
+   "itc_2a": 23.31,
+   "itc_3b": 22.92,
+   "outward_3b": 275.99
+  },
+  {
+   "period": "2024-10",
+   "itc_2a": 21.91,
+   "itc_3b": 22.25,
+   "outward_3b": 260.42
+  },
+  {
+   "period": "2024-11",
+   "itc_2a": 23.28,
+   "itc_3b": 23.07,
+   "outward_3b": 275.52
+  },
+  {
+   "period": "2024-12",
+   "itc_2a": 21.09,
+   "itc_3b": 21.41,
+   "outward_3b": 250.93
+  },
+  {
+   "period": "2025-01",
+   "itc_2a": 20.18,
+   "itc_3b": 19.92,
+   "outward_3b": 238.45
+  },
+  {
+   "period": "2025-02",
+   "itc_2a": 20.54,
+   "itc_3b": 20.53,
+   "outward_3b": 243.55
+  },
+  {
+   "period": "2025-03",
+   "itc_2a": 20.67,
+   "itc_3b": 20.26,
+   "outward_3b": 244.65
+  }
+ ],
+ "bank": [
+  {
+   "day": "2024-04-03",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 11.66,
+   "balance": 197.66,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-04-03",
+   "narration": "RTGS suppliers",
+   "amount": -41.87,
+   "balance": 155.79,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-05",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.82,
+   "balance": 180.61,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-04-05",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.01,
+   "balance": 196.62,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-04-09",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 28.92,
+   "balance": 225.54,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-04-10",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.17,
+   "balance": 244.71,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-04-10",
+   "narration": "RTGS suppliers",
+   "amount": -47.26,
+   "balance": 197.45,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-11",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.41,
+   "balance": 209.86,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-04-15",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 30.37,
+   "balance": 240.23,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-04-15",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 18.86,
+   "balance": 259.09,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-04-17",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 16.98,
+   "balance": 276.07,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-04-17",
+   "narration": "RTGS suppliers",
+   "amount": -44.29,
+   "balance": 231.78,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-22",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.11,
+   "balance": 247.89,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-04-24",
+   "narration": "RTGS suppliers",
+   "amount": -43.77,
+   "balance": 204.12,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-26",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 28.3,
+   "balance": 232.42,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-04-26",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.05,
+   "balance": 247.47,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-04-26",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 223.62,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.84,
+   "balance": 248.46,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 18.44,
+   "balance": 266.9,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.34,
+   "balance": 280.24,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "RTGS suppliers",
+   "amount": -40.97,
+   "balance": 239.27,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-06",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.43,
+   "balance": 255.7,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-05-07",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 23.88,
+   "balance": 279.58,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-05-08",
+   "narration": "RTGS suppliers",
+   "amount": -45.96,
+   "balance": 233.62,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-10",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.9,
+   "balance": 246.52,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-05-13",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.71,
+   "balance": 259.23,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-05-15",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.55,
+   "balance": 278.78,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-05-15",
+   "narration": "RTGS suppliers",
+   "amount": -42.84,
+   "balance": 235.94,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-17",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 32.12,
+   "balance": 268.06,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-05-21",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.24,
+   "balance": 282.3,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.71,
+   "balance": 303.01,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "RTGS suppliers",
+   "amount": -45.72,
+   "balance": 257.29,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-23",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 26.52,
+   "balance": 283.81,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-05-24",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 259.96,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-05-27",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.18,
+   "balance": 282.14,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-05-27",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 18.36,
+   "balance": 300.5,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.05,
+   "balance": 312.55,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "RTGS suppliers",
+   "amount": -43.43,
+   "balance": 269.12,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-31",
+   "narration": "NACH return insufficient funds",
+   "amount": -0.01,
+   "balance": 269.11,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-06-04",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 26.47,
+   "balance": 295.58,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-06-04",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.54,
+   "balance": 309.12,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-06-05",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 18.52,
+   "balance": 327.64,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-06-05",
+   "narration": "RTGS suppliers",
+   "amount": -47.65,
+   "balance": 279.99,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-11",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 23.42,
+   "balance": 303.41,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-06-11",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.37,
+   "balance": 322.78,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-06-12",
+   "narration": "RTGS suppliers",
+   "amount": -45.95,
+   "balance": 276.83,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-13",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 11.99,
+   "balance": 288.82,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-06-17",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.14,
+   "balance": 303.96,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-06-19",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 26.35,
+   "balance": 330.31,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-06-19",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 21.23,
+   "balance": 351.54,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-06-19",
+   "narration": "RTGS suppliers",
+   "amount": -45.27,
+   "balance": 306.27,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-21",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 282.42,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-06-26",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 28.46,
+   "balance": 310.88,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-06-26",
+   "narration": "RTGS suppliers",
+   "amount": -42.46,
+   "balance": 268.42,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-28",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.48,
+   "balance": 285.9,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-06-28",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.64,
+   "balance": 301.54,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-07-01",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.42,
+   "balance": 323.96,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-07-02",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.81,
+   "balance": 336.77,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-07-03",
+   "narration": "RTGS suppliers",
+   "amount": -40.76,
+   "balance": 296.01,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-05",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 14.49,
+   "balance": 310.5,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-07-08",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.07,
+   "balance": 332.57,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-07-09",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.26,
+   "balance": 344.83,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-07-10",
+   "narration": "RTGS suppliers",
+   "amount": -42.02,
+   "balance": 302.81,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-12",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.01,
+   "balance": 321.82,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-07-16",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.36,
+   "balance": 336.18,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-07-17",
+   "narration": "RTGS suppliers",
+   "amount": -40.81,
+   "balance": 295.37,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-18",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.13,
+   "balance": 315.5,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-07-19",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 28.99,
+   "balance": 344.49,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-07-19",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 320.64,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-07-22",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 32.84,
+   "balance": 353.48,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-07-22",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.59,
+   "balance": 367.07,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-07-24",
+   "narration": "RTGS suppliers",
+   "amount": -44.15,
+   "balance": 322.92,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-25",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.43,
+   "balance": 342.35,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-07-29",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.94,
+   "balance": 355.29,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-07-31",
+   "narration": "RTGS suppliers",
+   "amount": -46.0,
+   "balance": 309.29,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.82,
+   "balance": 332.11,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 15.56,
+   "balance": 347.67,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-08-05",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 25.62,
+   "balance": 373.29,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-08-07",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.4,
+   "balance": 392.69,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-08-07",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.09,
+   "balance": 407.78,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-08-07",
+   "narration": "RTGS suppliers",
+   "amount": -46.31,
+   "balance": 361.47,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-13",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 11.94,
+   "balance": 373.41,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 18.9,
+   "balance": 392.31,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "RTGS suppliers",
+   "amount": -44.78,
+   "balance": 347.53,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-16",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 32.6,
+   "balance": 380.13,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-08-16",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 356.28,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.79,
+   "balance": 381.07,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.33,
+   "balance": 401.4,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 16.85,
+   "balance": 418.25,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-08-21",
+   "narration": "RTGS suppliers",
+   "amount": -46.91,
+   "balance": 371.34,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-27",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.62,
+   "balance": 384.96,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-08-28",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.04,
+   "balance": 409.0,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-08-28",
+   "narration": "RTGS suppliers",
+   "amount": -47.86,
+   "balance": 361.14,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-29",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.66,
+   "balance": 377.8,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-09-02",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.95,
+   "balance": 391.75,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-09-04",
+   "narration": "RTGS suppliers",
+   "amount": -46.72,
+   "balance": 345.03,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-06",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 27.09,
+   "balance": 372.12,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-09-06",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.3,
+   "balance": 391.42,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-09-10",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.11,
+   "balance": 408.53,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-09-11",
+   "narration": "RTGS suppliers",
+   "amount": -48.38,
+   "balance": 360.15,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-13",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 31.64,
+   "balance": 391.79,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-09-13",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 11.89,
+   "balance": 403.68,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-09-13",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 379.83,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-09-16",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 15.07,
+   "balance": 394.9,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-09-17",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.3,
+   "balance": 417.2,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-09-17",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.42,
+   "balance": 430.62,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-09-18",
+   "narration": "RTGS suppliers",
+   "amount": -41.51,
+   "balance": 389.11,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-23",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.28,
+   "balance": 411.39,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-09-23",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.44,
+   "balance": 426.83,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-09-24",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.26,
+   "balance": 446.09,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-09-25",
+   "narration": "RTGS suppliers",
+   "amount": -46.83,
+   "balance": 399.26,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-30",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 31.33,
+   "balance": 430.59,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 15.73,
+   "balance": 446.32,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "RTGS suppliers",
+   "amount": -40.83,
+   "balance": 405.49,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-04",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 16.55,
+   "balance": 422.04,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-10-07",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 11.64,
+   "balance": 433.68,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-10-08",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 15.76,
+   "balance": 449.44,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-10-09",
+   "narration": "RTGS suppliers",
+   "amount": -47.82,
+   "balance": 401.62,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-10",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 23.11,
+   "balance": 424.73,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-10-11",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 400.88,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-10-14",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 30.99,
+   "balance": 431.87,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-10-15",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.01,
+   "balance": 443.88,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.72,
+   "balance": 461.6,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "RTGS suppliers",
+   "amount": -47.01,
+   "balance": 414.59,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-21",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.45,
+   "balance": 428.04,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-10-22",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 25.17,
+   "balance": 453.21,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.34,
+   "balance": 470.55,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "RTGS suppliers",
+   "amount": -48.56,
+   "balance": 421.99,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-28",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 29.79,
+   "balance": 451.78,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-10-30",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.82,
+   "balance": 472.6,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-10-30",
+   "narration": "RTGS suppliers",
+   "amount": -47.85,
+   "balance": 424.75,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-01",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.33,
+   "balance": 439.08,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-11-06",
+   "narration": "RTGS suppliers",
+   "amount": -43.34,
+   "balance": 395.74,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-07",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 14.53,
+   "balance": 410.27,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-11-08",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 30.12,
+   "balance": 440.39,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-11-08",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.87,
+   "balance": 456.26,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-11-08",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 432.41,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-11-11",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 27.84,
+   "balance": 460.25,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-11-11",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.73,
+   "balance": 474.98,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-11-12",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.42,
+   "balance": 494.4,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-11-13",
+   "narration": "RTGS suppliers",
+   "amount": -42.81,
+   "balance": 451.59,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-18",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 11.47,
+   "balance": 463.06,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-11-19",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.37,
+   "balance": 479.43,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-11-20",
+   "narration": "RTGS suppliers",
+   "amount": -44.63,
+   "balance": 434.8,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-21",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 21.95,
+   "balance": 456.75,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-11-26",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 21.23,
+   "balance": 477.98,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-11-27",
+   "narration": "RTGS suppliers",
+   "amount": -47.68,
+   "balance": 430.3,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-28",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 29.56,
+   "balance": 459.86,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.43,
+   "balance": 473.29,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-12-03",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.34,
+   "balance": 489.63,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-12-03",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 16.82,
+   "balance": 506.45,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 28.28,
+   "balance": 534.73,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "RTGS suppliers",
+   "amount": -42.31,
+   "balance": 492.42,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-06",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 468.57,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-12-09",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.82,
+   "balance": 486.39,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-12-10",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 23.14,
+   "balance": 509.53,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-12-11",
+   "narration": "RTGS suppliers",
+   "amount": -45.86,
+   "balance": 463.67,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-13",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.95,
+   "balance": 479.62,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-12-16",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.86,
+   "balance": 493.48,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-12-18",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 22.98,
+   "balance": 516.46,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-12-18",
+   "narration": "RTGS suppliers",
+   "amount": -46.02,
+   "balance": 470.44,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-19",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.69,
+   "balance": 491.13,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-12-25",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.2,
+   "balance": 515.33,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-12-25",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.37,
+   "balance": 532.7,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2024-12-25",
+   "narration": "RTGS suppliers",
+   "amount": -43.63,
+   "balance": 489.07,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-27",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.31,
+   "balance": 503.38,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2024-12-31",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 32.29,
+   "balance": 535.67,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2024-12-31",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 18.11,
+   "balance": 553.78,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-01-01",
+   "narration": "RTGS suppliers",
+   "amount": -43.36,
+   "balance": 510.42,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-03",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.14,
+   "balance": 525.56,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-01-03",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 501.71,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-01-08",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 27.66,
+   "balance": 529.37,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-01-08",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.42,
+   "balance": 541.79,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-01-08",
+   "narration": "RTGS suppliers",
+   "amount": -44.16,
+   "balance": 497.63,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-09",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.04,
+   "balance": 516.67,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-01-14",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.7,
+   "balance": 533.37,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-01-14",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.35,
+   "balance": 547.72,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-01-15",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 28.29,
+   "balance": 576.01,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-01-15",
+   "narration": "RTGS suppliers",
+   "amount": -42.63,
+   "balance": 533.38,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-21",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 21.28,
+   "balance": 554.66,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-01-22",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 14.9,
+   "balance": 569.56,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-01-22",
+   "narration": "RTGS suppliers",
+   "amount": -43.36,
+   "balance": 526.2,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-24",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 23.63,
+   "balance": 549.83,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-01-27",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.39,
+   "balance": 562.22,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-01-28",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 25.54,
+   "balance": 587.76,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-01-28",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 16.16,
+   "balance": 603.92,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-01-29",
+   "narration": "RTGS suppliers",
+   "amount": -46.12,
+   "balance": 557.8,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-31",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 533.95,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-02-04",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 26.15,
+   "balance": 560.1,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-02-04",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.99,
+   "balance": 580.09,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.94,
+   "balance": 594.03,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "RTGS suppliers",
+   "amount": -41.99,
+   "balance": 552.04,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-10",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 25.02,
+   "balance": 577.06,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-02-10",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 13.73,
+   "balance": 590.79,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "RTGS suppliers",
+   "amount": -47.31,
+   "balance": 543.48,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-13",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.63,
+   "balance": 561.11,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-02-18",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 27.43,
+   "balance": 588.54,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-02-18",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 12.92,
+   "balance": 601.46,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-02-19",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.62,
+   "balance": 619.08,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-02-19",
+   "narration": "RTGS suppliers",
+   "amount": -46.84,
+   "balance": 572.24,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-24",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 30.07,
+   "balance": 602.31,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-02-26",
+   "narration": "RTGS suppliers",
+   "amount": -44.01,
+   "balance": 558.3,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-27",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.32,
+   "balance": 577.62,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-02-28",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.73,
+   "balance": 593.35,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-02-28",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 569.5,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-03-04",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 29.26,
+   "balance": 598.76,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-03-04",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.12,
+   "balance": 613.88,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-03-05",
+   "narration": "RTGS suppliers",
+   "amount": -44.3,
+   "balance": 569.58,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-07",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.41,
+   "balance": 589.99,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-03-10",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 20.71,
+   "balance": 610.7,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-03-11",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.92,
+   "balance": 626.62,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-03-12",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.79,
+   "balance": 651.41,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-03-12",
+   "narration": "RTGS suppliers",
+   "amount": -46.62,
+   "balance": 604.79,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-17",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 15.0,
+   "balance": 619.79,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-03-18",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 24.68,
+   "balance": 644.47,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-03-19",
+   "narration": "RTGS suppliers",
+   "amount": -43.9,
+   "balance": 600.57,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-20",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 17.76,
+   "balance": 618.33,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-03-25",
+   "narration": "NEFT FreshMart Chain",
+   "amount": 31.75,
+   "balance": 650.08,
+   "counterparty": "FreshMart Chain"
+  },
+  {
+   "day": "2025-03-26",
+   "narration": "NEFT Annapurna Foods",
+   "amount": 19.87,
+   "balance": 669.95,
+   "counterparty": "Annapurna Foods"
+  },
+  {
+   "day": "2025-03-26",
+   "narration": "RTGS suppliers",
+   "amount": -48.36,
+   "balance": 621.59,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-27",
+   "narration": "NEFT Krishi Mandi",
+   "amount": 16.21,
+   "balance": 637.8,
+   "counterparty": "Krishi Mandi"
+  },
+  {
+   "day": "2025-03-28",
+   "narration": "Salaries",
+   "amount": -23.85,
+   "balance": 613.95,
+   "counterparty": ""
+  }
+ ],
+ "promoters": [
+  {
+   "name": "Promoter D",
+   "bureau_score": 733,
+   "open_litigation": 1,
+   "wilful_defaulter": false
+  }
+ ],
+ "site_visit_notes": [
+  "Plant is modern and clean.",
+  "One wage dispute reported, being settled."
+ ]
+}

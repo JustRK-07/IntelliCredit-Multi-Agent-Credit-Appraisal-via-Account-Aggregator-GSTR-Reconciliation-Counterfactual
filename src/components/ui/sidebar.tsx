@@ -57,7 +57,7 @@ const SidebarProvider = React.forwardRef<
       const stored = localStorage.getItem("sidebar:state");
       if (stored === "false") return false;
       if (stored === "true") return true;
-    } catch {}
+    } catch { /* storage may be blocked */ }
     return defaultOpen;
   };
 
@@ -72,7 +72,7 @@ const SidebarProvider = React.forwardRef<
         _setOpen(openState);
       }
 
-      try { localStorage.setItem("sidebar:state", String(openState)); } catch {}
+      try { localStorage.setItem("sidebar:state", String(openState)); } catch { /* storage may be blocked */ }
     },
     [setOpenProp, open],
   );

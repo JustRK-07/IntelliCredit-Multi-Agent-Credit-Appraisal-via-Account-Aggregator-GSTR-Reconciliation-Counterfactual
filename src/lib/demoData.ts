@@ -20,7 +20,7 @@ export const datasets: Dataset[] = [
     label: "Approve",
     emoji: "✅",
     score: 81,
-    companyName: "Reliance Textiles Pvt Ltd",
+    companyName: "Asmita Textiles Pvt Ltd",
     cin: "U17291MH2019PTC123456",
     pan: "AABCR1234F",
     gstin: "27AABCR1234F1Z5",

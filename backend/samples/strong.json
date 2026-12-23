@@ -1,0 +1,2720 @@
+{
+ "company": "Kaveri Weaves Pvt Ltd (fictional)",
+ "industry": "Textiles",
+ "industry_outlook": "positive",
+ "loan": {
+  "amount": 1900.0,
+  "annual_rate": 0.105,
+  "tenor_months": 60,
+  "purpose": "looms and working capital",
+  "collateral_value": 2000.0
+ },
+ "accounts": [
+  {
+   "year": "FY23",
+   "revenue": 7000.0,
+   "ebitda": 980.0,
+   "interest": 110.0,
+   "tax": 174.0,
+   "principal_repaid": 120.0,
+   "total_debt": 1100.0,
+   "net_worth": 3000.0,
+   "current_assets": 2600.0,
+   "current_liabilities": 1500.0
+  },
+  {
+   "year": "FY24",
+   "revenue": 8000.0,
+   "ebitda": 1160.0,
+   "interest": 105.0,
+   "tax": 211.0,
+   "principal_repaid": 120.0,
+   "total_debt": 1000.0,
+   "net_worth": 3600.0,
+   "current_assets": 2900.0,
+   "current_liabilities": 1650.0
+  },
+  {
+   "year": "FY25",
+   "revenue": 9000.0,
+   "ebitda": 1350.0,
+   "interest": 95.0,
+   "tax": 251.0,
+   "principal_repaid": 120.0,
+   "total_debt": 900.0,
+   "net_worth": 4300.0,
+   "current_assets": 3400.0,
+   "current_liabilities": 1900.0
+  }
+ ],
+ "gstr1": [
+  {
+   "period": "2024-04",
+   "buyer": "Metro Garments",
+   "taxable_value": 159.19
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Vastra Retail",
+   "taxable_value": 144.71
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Export House One",
+   "taxable_value": 144.71
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 144.71
+  },
+  {
+   "period": "2024-04",
+   "buyer": "Loom & Co",
+   "taxable_value": 130.24
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Metro Garments",
+   "taxable_value": 150.89
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Vastra Retail",
+   "taxable_value": 137.17
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Export House One",
+   "taxable_value": 137.17
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 137.17
+  },
+  {
+   "period": "2024-05",
+   "buyer": "Loom & Co",
+   "taxable_value": 123.46
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Metro Garments",
+   "taxable_value": 150.41
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Vastra Retail",
+   "taxable_value": 136.74
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Export House One",
+   "taxable_value": 136.74
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 136.74
+  },
+  {
+   "period": "2024-06",
+   "buyer": "Loom & Co",
+   "taxable_value": 123.07
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Metro Garments",
+   "taxable_value": 162.81
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Vastra Retail",
+   "taxable_value": 148.01
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Export House One",
+   "taxable_value": 148.01
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 148.01
+  },
+  {
+   "period": "2024-07",
+   "buyer": "Loom & Co",
+   "taxable_value": 133.21
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Metro Garments",
+   "taxable_value": 162.51
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Vastra Retail",
+   "taxable_value": 147.74
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Export House One",
+   "taxable_value": 147.74
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 147.74
+  },
+  {
+   "period": "2024-08",
+   "buyer": "Loom & Co",
+   "taxable_value": 132.96
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Metro Garments",
+   "taxable_value": 155.87
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Vastra Retail",
+   "taxable_value": 141.7
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Export House One",
+   "taxable_value": 141.7
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 141.7
+  },
+  {
+   "period": "2024-09",
+   "buyer": "Loom & Co",
+   "taxable_value": 127.53
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Metro Garments",
+   "taxable_value": 167.54
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Vastra Retail",
+   "taxable_value": 152.31
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Export House One",
+   "taxable_value": 152.31
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 152.31
+  },
+  {
+   "period": "2024-10",
+   "buyer": "Loom & Co",
+   "taxable_value": 137.08
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Metro Garments",
+   "taxable_value": 150.04
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Vastra Retail",
+   "taxable_value": 136.4
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Export House One",
+   "taxable_value": 136.4
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 136.4
+  },
+  {
+   "period": "2024-11",
+   "buyer": "Loom & Co",
+   "taxable_value": 122.76
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Metro Garments",
+   "taxable_value": 153.26
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Vastra Retail",
+   "taxable_value": 139.33
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Export House One",
+   "taxable_value": 139.33
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 139.33
+  },
+  {
+   "period": "2024-12",
+   "buyer": "Loom & Co",
+   "taxable_value": 125.39
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Metro Garments",
+   "taxable_value": 175.43
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Vastra Retail",
+   "taxable_value": 159.48
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Export House One",
+   "taxable_value": 159.48
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 159.48
+  },
+  {
+   "period": "2025-01",
+   "buyer": "Loom & Co",
+   "taxable_value": 143.54
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Metro Garments",
+   "taxable_value": 169.58
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Vastra Retail",
+   "taxable_value": 154.17
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Export House One",
+   "taxable_value": 154.17
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 154.17
+  },
+  {
+   "period": "2025-02",
+   "buyer": "Loom & Co",
+   "taxable_value": 138.75
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Metro Garments",
+   "taxable_value": 150.57
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Vastra Retail",
+   "taxable_value": 136.88
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Export House One",
+   "taxable_value": 136.88
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Suvarna Stores",
+   "taxable_value": 136.88
+  },
+  {
+   "period": "2025-03",
+   "buyer": "Loom & Co",
+   "taxable_value": 123.2
+  }
+ ],
+ "gst": [
+  {
+   "period": "2024-04",
+   "itc_2a": 60.78,
+   "itc_3b": 59.93,
+   "outward_3b": 721.05
+  },
+  {
+   "period": "2024-05",
+   "itc_2a": 57.61,
+   "itc_3b": 57.7,
+   "outward_3b": 681.51
+  },
+  {
+   "period": "2024-06",
+   "itc_2a": 57.43,
+   "itc_3b": 57.45,
+   "outward_3b": 677.12
+  },
+  {
+   "period": "2024-07",
+   "itc_2a": 62.16,
+   "itc_3b": 61.09,
+   "outward_3b": 733.32
+  },
+  {
+   "period": "2024-08",
+   "itc_2a": 62.05,
+   "itc_3b": 62.86,
+   "outward_3b": 732.21
+  },
+  {
+   "period": "2024-09",
+   "itc_2a": 59.51,
+   "itc_3b": 59.82,
+   "outward_3b": 708.12
+  },
+  {
+   "period": "2024-10",
+   "itc_2a": 63.97,
+   "itc_3b": 63.71,
+   "outward_3b": 761.38
+  },
+  {
+   "period": "2024-11",
+   "itc_2a": 57.29,
+   "itc_3b": 58.11,
+   "outward_3b": 677.14
+  },
+  {
+   "period": "2024-12",
+   "itc_2a": 58.52,
+   "itc_3b": 57.62,
+   "outward_3b": 691.82
+  },
+  {
+   "period": "2025-01",
+   "itc_2a": 66.98,
+   "itc_3b": 66.13,
+   "outward_3b": 794.08
+  },
+  {
+   "period": "2025-02",
+   "itc_2a": 64.75,
+   "itc_3b": 64.42,
+   "outward_3b": 767.35
+  },
+  {
+   "period": "2025-03",
+   "itc_2a": 57.49,
+   "itc_3b": 56.48,
+   "outward_3b": 678.98
+  }
+ ],
+ "bank": [
+  {
+   "day": "2024-04-01",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 34.02,
+   "balance": 574.02,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-04-03",
+   "narration": "NEFT Metro Garments",
+   "amount": 39.75,
+   "balance": 613.77,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-04-03",
+   "narration": "NEFT Vastra Retail",
+   "amount": 40.89,
+   "balance": 654.66,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-04-03",
+   "narration": "RTGS suppliers",
+   "amount": -127.19,
+   "balance": 527.47,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-05",
+   "narration": "NEFT Export House One",
+   "amount": 40.85,
+   "balance": 568.32,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-04-05",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.81,
+   "balance": 598.13,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-04-08",
+   "narration": "NEFT Metro Garments",
+   "amount": 37.8,
+   "balance": 635.93,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-04-08",
+   "narration": "NEFT Export House One",
+   "amount": 41.33,
+   "balance": 677.26,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-04-10",
+   "narration": "NEFT Loom & Co",
+   "amount": 32.41,
+   "balance": 709.67,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-04-10",
+   "narration": "RTGS suppliers",
+   "amount": -119.48,
+   "balance": 590.19,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-11",
+   "narration": "NEFT Vastra Retail",
+   "amount": 28.55,
+   "balance": 618.74,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-04-11",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 29.94,
+   "balance": 648.68,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-04-15",
+   "narration": "NEFT Vastra Retail",
+   "amount": 40.83,
+   "balance": 689.51,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-04-16",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 36.19,
+   "balance": 725.7,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-04-16",
+   "narration": "NEFT Loom & Co",
+   "amount": 32.83,
+   "balance": 758.53,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-04-17",
+   "narration": "RTGS suppliers",
+   "amount": -141.63,
+   "balance": 616.9,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-19",
+   "narration": "NEFT Metro Garments",
+   "amount": 32.77,
+   "balance": 649.67,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-04-19",
+   "narration": "NEFT Export House One",
+   "amount": 28.05,
+   "balance": 677.72,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-04-22",
+   "narration": "NEFT Vastra Retail",
+   "amount": 29.29,
+   "balance": 707.01,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-04-24",
+   "narration": "NEFT Loom & Co",
+   "amount": 25.99,
+   "balance": 733.0,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-04-24",
+   "narration": "RTGS suppliers",
+   "amount": -119.48,
+   "balance": 613.52,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-04-25",
+   "narration": "NEFT Export House One",
+   "amount": 41.44,
+   "balance": 654.96,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-04-25",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 34.34,
+   "balance": 689.3,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-04-26",
+   "narration": "NEFT Metro Garments",
+   "amount": 36.01,
+   "balance": 725.31,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-04-26",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 656.08,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-04-30",
+   "narration": "NEFT Export House One",
+   "amount": 34.84,
+   "balance": 690.92,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-04-30",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 40.86,
+   "balance": 731.78,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "NEFT Metro Garments",
+   "amount": 41.74,
+   "balance": 773.52,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-05-01",
+   "narration": "RTGS suppliers",
+   "amount": -134.74,
+   "balance": 638.78,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-02",
+   "narration": "NEFT Vastra Retail",
+   "amount": 39.17,
+   "balance": 677.95,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-05-03",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.43,
+   "balance": 707.38,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-05-06",
+   "narration": "NEFT Metro Garments",
+   "amount": 42.01,
+   "balance": 749.39,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-05-06",
+   "narration": "NEFT Export House One",
+   "amount": 37.33,
+   "balance": 786.72,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-05-07",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.36,
+   "balance": 816.08,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-05-08",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.24,
+   "balance": 857.32,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-05-08",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 34.87,
+   "balance": 892.19,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-05-08",
+   "narration": "RTGS suppliers",
+   "amount": -122.61,
+   "balance": 769.58,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-14",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 38.85,
+   "balance": 808.43,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-05-15",
+   "narration": "NEFT Vastra Retail",
+   "amount": 36.5,
+   "balance": 844.93,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-05-15",
+   "narration": "RTGS suppliers",
+   "amount": -122.71,
+   "balance": 722.22,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-16",
+   "narration": "NEFT Loom & Co",
+   "amount": 34.14,
+   "balance": 756.36,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-05-17",
+   "narration": "NEFT Metro Garments",
+   "amount": 42.33,
+   "balance": 798.69,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-05-17",
+   "narration": "NEFT Export House One",
+   "amount": 38.93,
+   "balance": 837.62,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-05-20",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.39,
+   "balance": 879.01,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-05-21",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 37.28,
+   "balance": 916.29,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "NEFT Export House One",
+   "amount": 34.23,
+   "balance": 950.52,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "NEFT Loom & Co",
+   "amount": 30.5,
+   "balance": 981.02,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-05-22",
+   "narration": "RTGS suppliers",
+   "amount": -141.15,
+   "balance": 839.87,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-24",
+   "narration": "NEFT Metro Garments",
+   "amount": 37.97,
+   "balance": 877.84,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-05-24",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 808.61,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-05-27",
+   "narration": "NEFT Export House One",
+   "amount": 30.83,
+   "balance": 839.44,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-05-28",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 32.37,
+   "balance": 871.81,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "NEFT Metro Garments",
+   "amount": 45.01,
+   "balance": 916.82,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "NEFT Vastra Retail",
+   "amount": 28.81,
+   "balance": 945.63,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-05-29",
+   "narration": "RTGS suppliers",
+   "amount": -140.2,
+   "balance": 805.43,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-05-30",
+   "narration": "NEFT Loom & Co",
+   "amount": 32.7,
+   "balance": 838.13,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-06-03",
+   "narration": "NEFT Metro Garments",
+   "amount": 37.76,
+   "balance": 875.89,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-06-03",
+   "narration": "NEFT Export House One",
+   "amount": 39.25,
+   "balance": 915.14,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-06-03",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 40.29,
+   "balance": 955.43,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-06-04",
+   "narration": "NEFT Loom & Co",
+   "amount": 30.88,
+   "balance": 986.31,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-06-05",
+   "narration": "NEFT Vastra Retail",
+   "amount": 38.76,
+   "balance": 1025.07,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-06-05",
+   "narration": "RTGS suppliers",
+   "amount": -121.46,
+   "balance": 903.61,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-10",
+   "narration": "NEFT Export House One",
+   "amount": 37.73,
+   "balance": 941.34,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-06-10",
+   "narration": "NEFT Loom & Co",
+   "amount": 26.81,
+   "balance": 968.15,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-06-11",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 41.44,
+   "balance": 1009.59,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-06-12",
+   "narration": "NEFT Metro Garments",
+   "amount": 31.78,
+   "balance": 1041.37,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-06-12",
+   "narration": "RTGS suppliers",
+   "amount": -140.32,
+   "balance": 901.05,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-13",
+   "narration": "NEFT Vastra Retail",
+   "amount": 34.11,
+   "balance": 935.16,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-06-17",
+   "narration": "NEFT Loom & Co",
+   "amount": 34.88,
+   "balance": 970.04,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-06-18",
+   "narration": "NEFT Metro Garments",
+   "amount": 39.78,
+   "balance": 1009.82,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-06-19",
+   "narration": "NEFT Export House One",
+   "amount": 29.85,
+   "balance": 1039.67,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-06-19",
+   "narration": "RTGS suppliers",
+   "amount": -135.68,
+   "balance": 903.99,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-06-21",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.27,
+   "balance": 945.26,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-06-21",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 29.51,
+   "balance": 974.77,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-06-21",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 905.54,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-06-24",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.48,
+   "balance": 944.02,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-06-25",
+   "narration": "NEFT Vastra Retail",
+   "amount": 33.7,
+   "balance": 977.72,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-06-25",
+   "narration": "NEFT Export House One",
+   "amount": 39.13,
+   "balance": 1016.85,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-06-25",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 28.08,
+   "balance": 1044.93,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-06-25",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.57,
+   "balance": 1073.5,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-06-26",
+   "narration": "RTGS suppliers",
+   "amount": -123.07,
+   "balance": 950.43,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-02",
+   "narration": "NEFT Export House One",
+   "amount": 28.54,
+   "balance": 978.97,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-07-03",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 40.12,
+   "balance": 1019.09,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-07-03",
+   "narration": "RTGS suppliers",
+   "amount": -130.24,
+   "balance": 888.85,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-05",
+   "narration": "NEFT Metro Garments",
+   "amount": 35.43,
+   "balance": 924.28,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-07-05",
+   "narration": "NEFT Vastra Retail",
+   "amount": 33.49,
+   "balance": 957.77,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-07-05",
+   "narration": "NEFT Loom & Co",
+   "amount": 35.08,
+   "balance": 992.85,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-07-08",
+   "narration": "NEFT Export House One",
+   "amount": 39.78,
+   "balance": 1032.63,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-07-09",
+   "narration": "NEFT Vastra Retail",
+   "amount": 34.94,
+   "balance": 1067.57,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-07-09",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 36.12,
+   "balance": 1103.69,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-07-09",
+   "narration": "NEFT Loom & Co",
+   "amount": 27.07,
+   "balance": 1130.76,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-07-10",
+   "narration": "RTGS suppliers",
+   "amount": -129.12,
+   "balance": 1001.64,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-12",
+   "narration": "NEFT Metro Garments",
+   "amount": 32.45,
+   "balance": 1034.09,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-07-15",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.94,
+   "balance": 1073.03,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-07-15",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 39.92,
+   "balance": 1112.95,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-07-15",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.02,
+   "balance": 1140.97,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-07-17",
+   "narration": "NEFT Vastra Retail",
+   "amount": 37.14,
+   "balance": 1178.11,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-07-17",
+   "narration": "RTGS suppliers",
+   "amount": -124.02,
+   "balance": 1054.09,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-19",
+   "narration": "NEFT Export House One",
+   "amount": 35.38,
+   "balance": 1089.47,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-07-19",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1020.24,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-07-22",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.19,
+   "balance": 1058.43,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-07-22",
+   "narration": "NEFT Export House One",
+   "amount": 33.83,
+   "balance": 1092.26,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-07-24",
+   "narration": "RTGS suppliers",
+   "amount": -134.81,
+   "balance": 957.45,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-07-26",
+   "narration": "NEFT Vastra Retail",
+   "amount": 28.08,
+   "balance": 985.53,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-07-26",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 41.17,
+   "balance": 1026.7,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-07-26",
+   "narration": "NEFT Loom & Co",
+   "amount": 31.31,
+   "balance": 1058.01,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-07-30",
+   "narration": "NEFT Export House One",
+   "amount": 37.37,
+   "balance": 1095.38,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-07-30",
+   "narration": "NEFT Loom & Co",
+   "amount": 35.39,
+   "balance": 1130.77,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-07-31",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 40.47,
+   "balance": 1171.24,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-07-31",
+   "narration": "RTGS suppliers",
+   "amount": -120.39,
+   "balance": 1050.85,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.2,
+   "balance": 1089.05,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-08-01",
+   "narration": "NEFT Vastra Retail",
+   "amount": 34.72,
+   "balance": 1123.77,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-08-05",
+   "narration": "NEFT Metro Garments",
+   "amount": 36.44,
+   "balance": 1160.21,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-08-05",
+   "narration": "NEFT Loom & Co",
+   "amount": 36.1,
+   "balance": 1196.31,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-08-06",
+   "narration": "NEFT Export House One",
+   "amount": 33.62,
+   "balance": 1229.93,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-08-06",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 36.96,
+   "balance": 1266.89,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-08-07",
+   "narration": "NEFT Vastra Retail",
+   "amount": 28.7,
+   "balance": 1295.59,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-08-07",
+   "narration": "RTGS suppliers",
+   "amount": -120.84,
+   "balance": 1174.75,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-12",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 33.21,
+   "balance": 1207.96,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-08-13",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.09,
+   "balance": 1249.05,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-08-13",
+   "narration": "NEFT Export House One",
+   "amount": 38.03,
+   "balance": 1287.08,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "NEFT Metro Garments",
+   "amount": 32.64,
+   "balance": 1319.72,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-08-14",
+   "narration": "RTGS suppliers",
+   "amount": -134.16,
+   "balance": 1185.56,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-15",
+   "narration": "NEFT Loom & Co",
+   "amount": 26.95,
+   "balance": 1212.51,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-08-16",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1143.28,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-08-19",
+   "narration": "NEFT Loom & Co",
+   "amount": 33.92,
+   "balance": 1177.2,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "NEFT Metro Garments",
+   "amount": 32.92,
+   "balance": 1210.12,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-08-20",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 32.63,
+   "balance": 1242.75,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-08-21",
+   "narration": "RTGS suppliers",
+   "amount": -117.33,
+   "balance": 1125.42,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-22",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.46,
+   "balance": 1166.88,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-08-22",
+   "narration": "NEFT Export House One",
+   "amount": 32.39,
+   "balance": 1199.27,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-08-26",
+   "narration": "NEFT Vastra Retail",
+   "amount": 33.01,
+   "balance": 1232.28,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-08-26",
+   "narration": "NEFT Loom & Co",
+   "amount": 37.2,
+   "balance": 1269.48,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-08-28",
+   "narration": "RTGS suppliers",
+   "amount": -137.29,
+   "balance": 1132.19,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-08-30",
+   "narration": "NEFT Metro Garments",
+   "amount": 37.45,
+   "balance": 1169.64,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-08-30",
+   "narration": "NEFT Export House One",
+   "amount": 36.33,
+   "balance": 1205.97,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-08-30",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 41.0,
+   "balance": 1246.97,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-09-02",
+   "narration": "NEFT Metro Garments",
+   "amount": 31.74,
+   "balance": 1278.71,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-09-03",
+   "narration": "NEFT Export House One",
+   "amount": 31.44,
+   "balance": 1310.15,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-09-03",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 39.04,
+   "balance": 1349.19,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-09-04",
+   "narration": "NEFT Vastra Retail",
+   "amount": 28.24,
+   "balance": 1377.43,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-09-04",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.98,
+   "balance": 1407.41,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-09-04",
+   "narration": "RTGS suppliers",
+   "amount": -130.76,
+   "balance": 1276.65,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-09",
+   "narration": "NEFT Export House One",
+   "amount": 38.76,
+   "balance": 1315.41,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-09-09",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.27,
+   "balance": 1343.68,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-09-10",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 33.58,
+   "balance": 1377.26,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-09-11",
+   "narration": "NEFT Vastra Retail",
+   "amount": 28.93,
+   "balance": 1406.19,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-09-11",
+   "narration": "RTGS suppliers",
+   "amount": -117.26,
+   "balance": 1288.93,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-13",
+   "narration": "NEFT Metro Garments",
+   "amount": 39.15,
+   "balance": 1328.08,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-09-13",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1258.85,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-09-16",
+   "narration": "NEFT Metro Garments",
+   "amount": 42.67,
+   "balance": 1301.52,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-09-16",
+   "narration": "NEFT Vastra Retail",
+   "amount": 36.11,
+   "balance": 1337.63,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-09-16",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 33.98,
+   "balance": 1371.61,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-09-17",
+   "narration": "NEFT Export House One",
+   "amount": 28.61,
+   "balance": 1400.22,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-09-18",
+   "narration": "NEFT Loom & Co",
+   "amount": 37.31,
+   "balance": 1437.53,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-09-18",
+   "narration": "RTGS suppliers",
+   "amount": -127.67,
+   "balance": 1309.86,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-23",
+   "narration": "NEFT Vastra Retail",
+   "amount": 34.99,
+   "balance": 1344.85,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-09-24",
+   "narration": "NEFT Export House One",
+   "amount": 40.68,
+   "balance": 1385.53,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-09-24",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 31.32,
+   "balance": 1416.85,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-09-24",
+   "narration": "NEFT Loom & Co",
+   "amount": 27.44,
+   "balance": 1444.29,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-09-25",
+   "narration": "NEFT Metro Garments",
+   "amount": 39.93,
+   "balance": 1484.22,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-09-25",
+   "narration": "RTGS suppliers",
+   "amount": -124.93,
+   "balance": 1359.29,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-09-30",
+   "narration": "NEFT Loom & Co",
+   "amount": 37.32,
+   "balance": 1396.61,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-10-01",
+   "narration": "NEFT Vastra Retail",
+   "amount": 31.71,
+   "balance": 1428.32,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.55,
+   "balance": 1466.87,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 32.5,
+   "balance": 1499.37,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-10-02",
+   "narration": "RTGS suppliers",
+   "amount": -117.79,
+   "balance": 1381.58,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-04",
+   "narration": "NEFT Export House One",
+   "amount": 37.0,
+   "balance": 1418.58,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-10-07",
+   "narration": "NEFT Metro Garments",
+   "amount": 41.63,
+   "balance": 1460.21,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-10-09",
+   "narration": "RTGS suppliers",
+   "amount": -131.0,
+   "balance": 1329.21,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-10",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 29.16,
+   "balance": 1358.37,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-10-10",
+   "narration": "NEFT Loom & Co",
+   "amount": 33.1,
+   "balance": 1391.47,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-10-11",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.23,
+   "balance": 1432.7,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-10-11",
+   "narration": "NEFT Export House One",
+   "amount": 34.27,
+   "balance": 1466.97,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-10-11",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1397.74,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-10-15",
+   "narration": "NEFT Export House One",
+   "amount": 32.44,
+   "balance": 1430.18,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-10-15",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 33.3,
+   "balance": 1463.48,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "NEFT Vastra Retail",
+   "amount": 37.21,
+   "balance": 1500.69,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "NEFT Loom & Co",
+   "amount": 37.16,
+   "balance": 1537.85,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-10-16",
+   "narration": "RTGS suppliers",
+   "amount": -138.56,
+   "balance": 1399.29,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-17",
+   "narration": "NEFT Metro Garments",
+   "amount": 45.24,
+   "balance": 1444.53,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-10-21",
+   "narration": "NEFT Metro Garments",
+   "amount": 31.54,
+   "balance": 1476.07,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-10-21",
+   "narration": "NEFT Export House One",
+   "amount": 28.86,
+   "balance": 1504.93,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "NEFT Vastra Retail",
+   "amount": 33.66,
+   "balance": 1538.59,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "NEFT Loom & Co",
+   "amount": 32.38,
+   "balance": 1570.97,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-10-23",
+   "narration": "RTGS suppliers",
+   "amount": -134.81,
+   "balance": 1436.16,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-10-24",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 39.75,
+   "balance": 1475.91,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-10-28",
+   "narration": "NEFT Metro Garments",
+   "amount": 37.46,
+   "balance": 1513.37,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-10-28",
+   "narration": "NEFT Export House One",
+   "amount": 31.34,
+   "balance": 1544.71,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-10-29",
+   "narration": "NEFT Vastra Retail",
+   "amount": 31.42,
+   "balance": 1576.13,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-10-30",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 41.16,
+   "balance": 1617.29,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-10-30",
+   "narration": "RTGS suppliers",
+   "amount": -117.72,
+   "balance": 1499.57,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-01",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.95,
+   "balance": 1528.52,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-11-05",
+   "narration": "NEFT Vastra Retail",
+   "amount": 27.71,
+   "balance": 1556.23,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-11-05",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.02,
+   "balance": 1584.25,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-11-06",
+   "narration": "NEFT Metro Garments",
+   "amount": 33.78,
+   "balance": 1618.03,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-11-06",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 34.65,
+   "balance": 1652.68,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-11-06",
+   "narration": "RTGS suppliers",
+   "amount": -136.98,
+   "balance": 1515.7,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-07",
+   "narration": "NEFT Export House One",
+   "amount": 28.85,
+   "balance": 1544.55,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-11-08",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1475.32,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-11-11",
+   "narration": "NEFT Metro Garments",
+   "amount": 34.49,
+   "balance": 1509.81,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-11-11",
+   "narration": "NEFT Vastra Retail",
+   "amount": 29.68,
+   "balance": 1539.49,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-11-11",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 31.84,
+   "balance": 1571.33,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-11-12",
+   "narration": "NEFT Loom & Co",
+   "amount": 25.98,
+   "balance": 1597.31,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-11-13",
+   "narration": "RTGS suppliers",
+   "amount": -141.69,
+   "balance": 1455.62,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-15",
+   "narration": "NEFT Export House One",
+   "amount": 28.27,
+   "balance": 1483.89,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-11-19",
+   "narration": "NEFT Metro Garments",
+   "amount": 40.48,
+   "balance": 1524.37,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-11-20",
+   "narration": "NEFT Export House One",
+   "amount": 37.67,
+   "balance": 1562.04,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-11-20",
+   "narration": "RTGS suppliers",
+   "amount": -117.96,
+   "balance": 1444.08,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-21",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 29.76,
+   "balance": 1473.84,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-11-22",
+   "narration": "NEFT Vastra Retail",
+   "amount": 33.09,
+   "balance": 1506.93,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-11-22",
+   "narration": "NEFT Loom & Co",
+   "amount": 32.94,
+   "balance": 1539.87,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-11-25",
+   "narration": "NEFT Loom & Co",
+   "amount": 35.22,
+   "balance": 1575.09,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-11-27",
+   "narration": "RTGS suppliers",
+   "amount": -131.99,
+   "balance": 1443.1,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Metro Garments",
+   "amount": 40.02,
+   "balance": 1483.12,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Vastra Retail",
+   "amount": 29.62,
+   "balance": 1512.74,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Export House One",
+   "amount": 38.12,
+   "balance": 1550.86,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-11-29",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 39.25,
+   "balance": 1590.11,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-12-02",
+   "narration": "NEFT Vastra Retail",
+   "amount": 29.54,
+   "balance": 1619.65,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-12-03",
+   "narration": "NEFT Metro Garments",
+   "amount": 31.76,
+   "balance": 1651.41,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "NEFT Export House One",
+   "amount": 40.98,
+   "balance": 1692.39,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-12-04",
+   "narration": "RTGS suppliers",
+   "amount": -117.32,
+   "balance": 1575.07,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-05",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 39.27,
+   "balance": 1614.34,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-12-06",
+   "narration": "NEFT Loom & Co",
+   "amount": 25.56,
+   "balance": 1639.9,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-12-06",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1570.67,
+   "counterparty": ""
+  },
+  {
+   "day": "2024-12-09",
+   "narration": "NEFT Loom & Co",
+   "amount": 33.14,
+   "balance": 1603.81,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-12-11",
+   "narration": "RTGS suppliers",
+   "amount": -118.54,
+   "balance": 1485.27,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-12",
+   "narration": "NEFT Vastra Retail",
+   "amount": 31.34,
+   "balance": 1516.61,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-12-12",
+   "narration": "NEFT Export House One",
+   "amount": 38.74,
+   "balance": 1555.35,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-12-13",
+   "narration": "NEFT Metro Garments",
+   "amount": 40.83,
+   "balance": 1596.18,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-12-13",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 40.12,
+   "balance": 1636.3,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-12-16",
+   "narration": "NEFT Vastra Retail",
+   "amount": 39.41,
+   "balance": 1675.71,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-12-17",
+   "narration": "NEFT Export House One",
+   "amount": 37.79,
+   "balance": 1713.5,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-12-17",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 30.89,
+   "balance": 1744.39,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-12-18",
+   "narration": "RTGS suppliers",
+   "amount": -126.76,
+   "balance": 1617.63,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-19",
+   "narration": "NEFT Metro Garments",
+   "amount": 34.3,
+   "balance": 1651.93,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-12-19",
+   "narration": "NEFT Loom & Co",
+   "amount": 31.08,
+   "balance": 1683.01,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-12-24",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 28.76,
+   "balance": 1711.77,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-12-24",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.06,
+   "balance": 1740.83,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2024-12-25",
+   "narration": "NEFT Vastra Retail",
+   "amount": 38.31,
+   "balance": 1779.14,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2024-12-25",
+   "narration": "RTGS suppliers",
+   "amount": -133.74,
+   "balance": 1645.4,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2024-12-26",
+   "narration": "NEFT Metro Garments",
+   "amount": 44.33,
+   "balance": 1689.73,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2024-12-27",
+   "narration": "NEFT Export House One",
+   "amount": 36.45,
+   "balance": 1726.18,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-12-30",
+   "narration": "NEFT Export House One",
+   "amount": 34.42,
+   "balance": 1760.6,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2024-12-30",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 37.28,
+   "balance": 1797.88,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2024-12-31",
+   "narration": "NEFT Vastra Retail",
+   "amount": 27.86,
+   "balance": 1825.74,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-01-01",
+   "narration": "NEFT Metro Garments",
+   "amount": 39.92,
+   "balance": 1865.66,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-01-01",
+   "narration": "RTGS suppliers",
+   "amount": -130.24,
+   "balance": 1735.42,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-02",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.55,
+   "balance": 1763.97,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-01-03",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1694.74,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-01-06",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.45,
+   "balance": 1736.19,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-01-06",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 40.66,
+   "balance": 1776.85,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-01-06",
+   "narration": "NEFT Loom & Co",
+   "amount": 28.53,
+   "balance": 1805.38,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-01-08",
+   "narration": "RTGS suppliers",
+   "amount": -118.81,
+   "balance": 1686.57,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-09",
+   "narration": "NEFT Metro Garments",
+   "amount": 37.56,
+   "balance": 1724.13,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-01-10",
+   "narration": "NEFT Export House One",
+   "amount": 30.45,
+   "balance": 1754.58,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-01-13",
+   "narration": "NEFT Loom & Co",
+   "amount": 26.69,
+   "balance": 1781.27,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-01-14",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 28.73,
+   "balance": 1810.0,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-01-15",
+   "narration": "RTGS suppliers",
+   "amount": -130.43,
+   "balance": 1679.57,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-16",
+   "narration": "NEFT Vastra Retail",
+   "amount": 41.45,
+   "balance": 1721.02,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-01-16",
+   "narration": "NEFT Export House One",
+   "amount": 30.6,
+   "balance": 1751.62,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-01-17",
+   "narration": "NEFT Metro Garments",
+   "amount": 45.21,
+   "balance": 1796.83,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-01-20",
+   "narration": "NEFT Export House One",
+   "amount": 37.43,
+   "balance": 1834.26,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-01-21",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 34.59,
+   "balance": 1868.85,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-01-22",
+   "narration": "NEFT Metro Garments",
+   "amount": 32.48,
+   "balance": 1901.33,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-01-22",
+   "narration": "RTGS suppliers",
+   "amount": -120.96,
+   "balance": 1780.37,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-23",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.83,
+   "balance": 1810.2,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-01-24",
+   "narration": "NEFT Vastra Retail",
+   "amount": 31.56,
+   "balance": 1841.76,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-01-28",
+   "narration": "NEFT Export House One",
+   "amount": 33.45,
+   "balance": 1875.21,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-01-29",
+   "narration": "NEFT Loom & Co",
+   "amount": 24.94,
+   "balance": 1900.15,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-01-29",
+   "narration": "RTGS suppliers",
+   "amount": -136.32,
+   "balance": 1763.83,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-01-30",
+   "narration": "NEFT Metro Garments",
+   "amount": 40.84,
+   "balance": 1804.67,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-01-30",
+   "narration": "NEFT Vastra Retail",
+   "amount": 31.87,
+   "balance": 1836.54,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-01-30",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 32.07,
+   "balance": 1868.61,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-01-31",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1799.38,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-02-03",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 33.13,
+   "balance": 1832.51,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-02-04",
+   "narration": "NEFT Vastra Retail",
+   "amount": 37.56,
+   "balance": 1870.07,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "NEFT Export House One",
+   "amount": 31.2,
+   "balance": 1901.27,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-02-05",
+   "narration": "RTGS suppliers",
+   "amount": -140.85,
+   "balance": 1760.42,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-06",
+   "narration": "NEFT Metro Garments",
+   "amount": 32.29,
+   "balance": 1792.71,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-02-07",
+   "narration": "NEFT Loom & Co",
+   "amount": 25.88,
+   "balance": 1818.59,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-02-11",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 31.14,
+   "balance": 1849.73,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "NEFT Metro Garments",
+   "amount": 43.47,
+   "balance": 1893.2,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "NEFT Vastra Retail",
+   "amount": 29.1,
+   "balance": 1922.3,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "NEFT Export House One",
+   "amount": 36.48,
+   "balance": 1958.78,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "NEFT Loom & Co",
+   "amount": 30.36,
+   "balance": 1989.14,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-02-12",
+   "narration": "RTGS suppliers",
+   "amount": -125.02,
+   "balance": 1864.12,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-17",
+   "narration": "NEFT Loom & Co",
+   "amount": 25.54,
+   "balance": 1889.66,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-02-19",
+   "narration": "NEFT Metro Garments",
+   "amount": 42.42,
+   "balance": 1932.08,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-02-19",
+   "narration": "RTGS suppliers",
+   "amount": -135.84,
+   "balance": 1796.24,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-20",
+   "narration": "NEFT Vastra Retail",
+   "amount": 39.94,
+   "balance": 1836.18,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-02-20",
+   "narration": "NEFT Export House One",
+   "amount": 40.34,
+   "balance": 1876.52,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-02-21",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 35.3,
+   "balance": 1911.82,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-02-25",
+   "narration": "NEFT Vastra Retail",
+   "amount": 36.62,
+   "balance": 1948.44,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-02-26",
+   "narration": "NEFT Export House One",
+   "amount": 34.42,
+   "balance": 1982.86,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-02-26",
+   "narration": "RTGS suppliers",
+   "amount": -124.14,
+   "balance": 1858.72,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-02-27",
+   "narration": "NEFT Metro Garments",
+   "amount": 39.83,
+   "balance": 1898.55,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-02-27",
+   "narration": "NEFT Loom & Co",
+   "amount": 30.09,
+   "balance": 1928.64,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-02-28",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 29.46,
+   "balance": 1958.1,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-02-28",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1888.87,
+   "counterparty": ""
+  },
+  {
+   "day": "2025-03-03",
+   "narration": "NEFT Loom & Co",
+   "amount": 27.01,
+   "balance": 1915.88,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-03-04",
+   "narration": "NEFT Export House One",
+   "amount": 31.86,
+   "balance": 1947.74,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-03-05",
+   "narration": "NEFT Metro Garments",
+   "amount": 41.72,
+   "balance": 1989.46,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-03-05",
+   "narration": "NEFT Vastra Retail",
+   "amount": 33.32,
+   "balance": 2022.78,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-03-05",
+   "narration": "RTGS suppliers",
+   "amount": -121.02,
+   "balance": 1901.76,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-07",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 36.95,
+   "balance": 1938.71,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-03-11",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.09,
+   "balance": 1976.8,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-03-12",
+   "narration": "RTGS suppliers",
+   "amount": -119.18,
+   "balance": 1857.62,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-13",
+   "narration": "NEFT Vastra Retail",
+   "amount": 35.31,
+   "balance": 1892.93,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-03-13",
+   "narration": "NEFT Export House One",
+   "amount": 40.24,
+   "balance": 1933.17,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-03-13",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 33.61,
+   "balance": 1966.78,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-03-14",
+   "narration": "NEFT Loom & Co",
+   "amount": 27.32,
+   "balance": 1994.1,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-03-18",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 39.98,
+   "balance": 2034.08,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-03-19",
+   "narration": "NEFT Metro Garments",
+   "amount": 38.93,
+   "balance": 2073.01,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-03-19",
+   "narration": "NEFT Vastra Retail",
+   "amount": 31.0,
+   "balance": 2104.01,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-03-19",
+   "narration": "NEFT Export House One",
+   "amount": 38.9,
+   "balance": 2142.91,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-03-19",
+   "narration": "RTGS suppliers",
+   "amount": -136.19,
+   "balance": 2006.72,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-20",
+   "narration": "NEFT Loom & Co",
+   "amount": 29.69,
+   "balance": 2036.41,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-03-25",
+   "narration": "NEFT Metro Garments",
+   "amount": 36.2,
+   "balance": 2072.61,
+   "counterparty": "Metro Garments"
+  },
+  {
+   "day": "2025-03-26",
+   "narration": "NEFT Vastra Retail",
+   "amount": 38.11,
+   "balance": 2110.72,
+   "counterparty": "Vastra Retail"
+  },
+  {
+   "day": "2025-03-26",
+   "narration": "NEFT Suvarna Stores",
+   "amount": 29.44,
+   "balance": 2140.16,
+   "counterparty": "Suvarna Stores"
+  },
+  {
+   "day": "2025-03-26",
+   "narration": "RTGS suppliers",
+   "amount": -137.34,
+   "balance": 2002.82,
+   "counterparty": "Suppliers"
+  },
+  {
+   "day": "2025-03-27",
+   "narration": "NEFT Export House One",
+   "amount": 31.53,
+   "balance": 2034.35,
+   "counterparty": "Export House One"
+  },
+  {
+   "day": "2025-03-28",
+   "narration": "NEFT Loom & Co",
+   "amount": 31.52,
+   "balance": 2065.87,
+   "counterparty": "Loom & Co"
+  },
+  {
+   "day": "2025-03-28",
+   "narration": "Salaries",
+   "amount": -69.23,
+   "balance": 1996.64,
+   "counterparty": ""
+  }
+ ],
+ "promoters": [
+  {
+   "name": "Promoter A",
+   "bureau_score": 801,
+   "open_litigation": 0,
+   "wilful_defaulter": false
+  },
+  {
+   "name": "Promoter B",
+   "bureau_score": 742,
+   "open_litigation": 1,
+   "wilful_defaulter": false
+  }
+ ],
+ "site_visit_notes": [
+  "Unit running at full capacity. Machinery is well maintained."
+ ]
+}

@@ -2,11 +2,12 @@ import { useLocation, useNavigate } from "react-router-dom";
 import { useDataset } from "@/contexts/DatasetContext";
 import { useTheme } from "@/contexts/ThemeContext";
 import { getRiskData } from "@/lib/riskData";
-import { Wifi, Palette } from "lucide-react";
+import { Palette } from "lucide-react";
 import { Tooltip, TooltipTrigger, TooltipContent } from "@/components/ui/tooltip";
 
 const pageTitles: Record<string, string> = {
   "/": "Dashboard",
+  "/live": "Live Appraisal",
   "/upload": "Document Upload",
   "/agents": "Agent Progress",
   "/risk": "Risk Analytics",
@@ -24,6 +25,7 @@ export function AppHeader() {
   const { dataset, activeDataset } = useDataset();
   const { toggleTheme, themeName } = useTheme();
   const risk = getRiskData(activeDataset);
+  const live = location.pathname === "/live";
   const title = pageTitles[location.pathname] || "IntelliCredit AI";
 
   const scoreColor =
@@ -42,10 +44,12 @@ export function AppHeader() {
       <div className="flex items-center gap-2 text-sm">
         <span className="text-muted-foreground font-body">IntelliCredit</span>
         <span className="text-muted-foreground/40">/</span>
-        <span className="text-primary/80 font-display font-medium truncate max-w-[180px]">
-          {dataset.companyName}
-        </span>
-        <span className="text-muted-foreground/40">/</span>
+        {!live && (
+          <>
+            <span className="text-primary/80 font-display font-medium truncate max-w-[180px]">{dataset.companyName}</span>
+            <span className="text-muted-foreground/40">/</span>
+          </>
+        )}
         <span className="text-foreground font-display font-medium">{title}</span>
       </div>
 
@@ -66,6 +70,8 @@ export function AppHeader() {
           </TooltipContent>
         </Tooltip>
 
+        {!live && (
+          <>
         <button
           onClick={() => navigate("/risk")}
           className={`flex items-center gap-1.5 px-2.5 py-1 rounded-full text-xs font-mono-numbers font-bold border shadow-md cursor-pointer transition-all hover:scale-105 ${scoreColor} ${scoreGlow}`}
@@ -78,18 +84,8 @@ export function AppHeader() {
         <div className="bg-secondary px-3 py-1 rounded-md text-xs font-mono-numbers text-muted-foreground">
           {dataset.cin.slice(0, 12)}…
         </div>
-
-        <div className="bg-secondary px-3 py-1 rounded-full text-[10px] font-display uppercase tracking-wider text-muted-foreground">
-          Idle
-        </div>
-
-        <div className="flex items-center gap-1.5">
-          <span className="relative flex h-2 w-2">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-safe opacity-75"></span>
-            <span className="relative inline-flex rounded-full h-2 w-2 bg-safe"></span>
-          </span>
-          <Wifi className="h-3.5 w-3.5 text-safe" />
-        </div>
+          </>
+        )}
       </div>
     </header>
   );
